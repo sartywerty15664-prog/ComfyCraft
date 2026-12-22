@@ -39,7 +39,7 @@ public final class FeatureCatalog {
         add(registry, "keystrokes_hud", "Keystrokes HUD", "Display local keyboard and mouse input.", FeatureCategory.HUD);
         add(registry, "cps_hud", "CPS HUD", "Display local clicks per second.", FeatureCategory.HUD);
         add(registry, "coordinates_hud", "Coordinates HUD", "Display local position and direction.", FeatureCategory.HUD);
-        add(registry, "fps_ping_hud", "FPS & Ping HUD", "Display frame rate and available connection latency.");
+        add(registry, "fps_ping_hud", "FPS & Ping HUD", "Display frame rate and available connection latency.", FeatureCategory.HUD);
 
         // Quality-of-life modules
         add(registry, "chat_history", "Chat History", "Search and review locally retained chat history.", FeatureCategory.QUALITY_OF_LIFE);
@@ -56,7 +56,6 @@ public final class FeatureCatalog {
         add(registry, "fast_swap", "Fast Swap", "Provide configurable manual item-swap shortcuts.", FeatureCategory.QUALITY_OF_LIFE);
         add(registry, "auto_reconnect", "Auto Reconnect", "Offer a user-configured reconnect prompt after an unexpected disconnect.", FeatureCategory.QUALITY_OF_LIFE);
         add(registry, "auto_respawn", "Auto Respawn", "Offer a configurable respawn confirmation shortcut.", FeatureCategory.QUALITY_OF_LIFE);
-        add(registry, "shulker_preview", "Shulker Preview", "Preview container contents when supported by client data.", FeatureCategory.QUALITY_OF_LIFE);
 
         // Performance and content
         add(registry, "performance_profile", "Performance Profile", "Apply a compatible client-side graphics profile.", FeatureCategory.PERFORMANCE);
