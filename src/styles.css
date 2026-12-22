@@ -68,3 +68,102 @@
 .content-tab { border:0; border-bottom:2px solid transparent; background:transparent; color:var(--muted); padding:10px 14px; font:inherit; font-size:13px; cursor:pointer; }
 .content-tab:hover { color:var(--text); }
 .content-tab.active { color:var(--text); border-bottom-color:var(--accent); }
+
+
+/* Linux client UI refresh: cyan accent and adaptive desktop layouts */
+:root {
+  --accent: #55d6e8;
+  --accent-strong: #20b8d0;
+  --surface: #191d22;
+  --surface-raised: #222830;
+  --border: #303943;
+  --text: #eef4f6;
+  --muted: #9aa8b2;
+}
+.brand-mark { background: linear-gradient(135deg,#62e2ef,#167e9c); box-shadow: 0 5px 22px #35cce455; }
+.nav-item.active { background: #1d3036; color: #e4fbff; box-shadow: inset 2px 0 var(--accent); }
+.nav-item:hover { background: #202b31; color: #e4fbff; }
+.eyebrow,.nav-label { color: #70cbd7; }
+.game-icon { background: #20343a; color: #75deeb; }
+.launch-card { border-color: #34444b; background: linear-gradient(145deg,#202a30,#171c21); }
+.play-button { background: linear-gradient(110deg,#168ca4,#27b9c9); opacity: 1; }
+.play-button:disabled { opacity: .48; }
+.outline-button,.primary-button { border-color: #3d6972; background: #20343a; color: #c9f8fc; }
+.primary-button { background: #147f93; border-color: #249eb0; color: #fff; }
+.outline-button:hover,.primary-button:hover { background: #28505a; }
+.instance-row.selected { border-color: #348b99; background: #1d2b30; }
+.text-action { color: #77d9e5; }
+.text-action:hover { color: #d7fbff; }
+.create-panel input:focus,.create-panel select:focus,.rename-form input:focus { border-color: var(--accent); }
+.content-tab.active { border-bottom-color: var(--accent); }
+.mod-search input:focus { border-color: var(--accent); }
+.quick-card { color: #75dbe7; }
+.settings-row strong { color: #7bd9e4; }
+
+@media (max-width: 1000px) {
+  .sidebar { width: 205px; padding-inline: 14px; }
+  .topbar { padding-inline: 26px; }
+  .page { padding-inline: 32px; }
+  .play-page { padding-top: 54px; }
+}
+
+@media (max-width: 760px) {
+  body { min-width: 320px; }
+  .app-shell { display: flex; flex-direction: column; min-height: 100vh; }
+  .sidebar {
+    width: 100%;
+    padding: 14px 16px 10px;
+    border-right: 0;
+    border-bottom: 1px solid #292832;
+    gap: 12px;
+  }
+  .brand { padding: 0 2px 2px; }
+  .brand-mark { width: 32px; height: 32px; border-radius: 10px; }
+  .sidebar .nav-label { display: none; }
+  .sidebar nav {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .sidebar nav::-webkit-scrollbar { display: none; }
+  .nav-item { flex: 0 0 auto; padding: 9px 11px; font-size: 12px; }
+  .sidebar-bottom { display: none; }
+  .topbar { height: 52px; padding: 0 18px; }
+  .top-status { font-size: 10px; }
+  .page,.play-page { padding: 34px 18px; }
+  h1 { font-size: clamp(42px, 12vw, 58px); letter-spacing: -2px; }
+  h2 { font-size: 32px; }
+  .launch-card { margin-top: 26px; padding: 17px; }
+  .card-top { flex-wrap: wrap; }
+  .instance-info { flex: 1 1 calc(100% - 68px); }
+  .instance-select { width: 100%; max-width: none; }
+  .launch-meta { gap: 0; justify-content: space-between; }
+  .launch-meta b { font-size: 10px; }
+  .play-button { flex-wrap: wrap; gap: 7px; }
+  .play-button span { flex-basis: 100%; text-align: center; }
+  .quick-grid { grid-template-columns: 1fr; }
+  .page-heading { align-items: flex-start; flex-direction: column; }
+  .create-panel { align-items: stretch; flex-direction: column; }
+  .create-panel label { min-width: 0; width: 100%; }
+  .instance-row { flex-wrap: wrap; }
+  .instance-row-info { flex-basis: calc(100% - 64px); }
+  .notice { margin: 12px 14px 0; }
+  .mod-search { flex-wrap: wrap; }
+  .mod-search input { flex-basis: 100%; }
+  .mod-search .primary-button { justify-content: center; width: 100%; }
+  .settings-row { gap: 12px; }
+  .settings-row div { min-width: 0; }
+  .settings-row span { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 420px) {
+  .top-status { display: none; }
+  .page,.play-page { padding-inline: 14px; }
+  .launch-meta { flex-wrap: wrap; gap: 14px 22px; }
+  .launch-meta div { min-width: 72px; }
+  .content-tab { padding-inline: 9px; font-size: 11px; }
+  .installed-mod-row { align-items: flex-start; }
+  .installed-mod-row small { overflow-wrap: anywhere; }
+}
