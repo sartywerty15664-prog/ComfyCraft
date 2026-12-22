@@ -52,3 +52,8 @@ pnpm tauri dev
 - Never embed an OAuth client secret in the desktop application.
 
 See [ROADMAP.md](docs/ROADMAP.md), [ARCHITECTURE.md](docs/ARCHITECTURE.md) and [LAUNCH_PIPELINE.md](docs/LAUNCH_PIPELINE.md).
+
+
+## In-game Fabric client
+
+The separate `client/` Gradle project contains the Fabric client module for Minecraft 26.3. The first code layer establishes the client entrypoint, feature categories, module registry, persistent configuration storage and the initial feature inventory. Feature inventory entries are not represented as finished in-game behavior until their implementations and event/render hooks are added.
