@@ -21,6 +21,10 @@ public final class FeatureCatalog {
         add(registry, "zoom", "Zoom", "Configurable client-side camera zoom.", FeatureCategory.VISUALS);
         add(registry, "crosshair", "Crosshair", "Custom crosshair shape, size, gap and color.", FeatureCategory.VISUALS);
         add(registry, "time_weather", "Time & Weather", "Local-only time and weather visual overrides.", FeatureCategory.VISUALS);
+        add(registry, "hitbox_visualizer", "Hitbox Visualizer", "Render vanilla entity hitboxes for debugging and visibility.", FeatureCategory.VISUALS);
+        add(registry, "aspect_ratio", "Aspect Ratio", "Configure a local presentation aspect ratio.", FeatureCategory.VISUALS);
+        add(registry, "render_tweaks", "Render Tweaks", "Apply configurable client-side rendering adjustments.", FeatureCategory.VISUALS);
+        add(registry, "camera_tweaks", "Camera Tweaks", "Configure local camera behavior and perspective transitions.", FeatureCategory.VISUALS);
 
         // HUD modules
         add(registry, "target_hud", "Target HUD", "Display information about the entity currently targeted.", FeatureCategory.HUD);
@@ -32,6 +36,10 @@ public final class FeatureCatalog {
         add(registry, "hit_counter", "Hit Counter", "Track a local hit streak with a configurable timeout.", FeatureCategory.HUD);
         add(registry, "watermark", "Watermark", "Movable status island with configurable widgets.", FeatureCategory.HUD);
         add(registry, "totem_tracker", "Totem Tracker", "Display observed totem activation events.", FeatureCategory.HUD);
+        add(registry, "keystrokes_hud", "Keystrokes HUD", "Display local keyboard and mouse input.", FeatureCategory.HUD);
+        add(registry, "cps_hud", "CPS HUD", "Display local clicks per second.", FeatureCategory.HUD);
+        add(registry, "coordinates_hud", "Coordinates HUD", "Display local position and direction.", FeatureCategory.HUD);
+        add(registry, "fps_ping_hud", "FPS & Ping HUD", "Display frame rate and available connection latency.");
 
         // Quality-of-life modules
         add(registry, "chat_history", "Chat History", "Search and review locally retained chat history.", FeatureCategory.QUALITY_OF_LIFE);
@@ -41,6 +49,14 @@ public final class FeatureCatalog {
         add(registry, "item_highlight_rules", "Item Highlight Rules", "Create and manage item highlighting presets.", FeatureCategory.QUALITY_OF_LIFE);
         add(registry, "streamer_mode", "Streamer Mode", "Hide selected local HUD fields in captures.", FeatureCategory.QUALITY_OF_LIFE);
         add(registry, "event_markers", "Event Markers", "Manage manually created world and event markers.", FeatureCategory.QUALITY_OF_LIFE);
+        add(registry, "armor_notifier", "Armor Notifier", "Notify when equipped armor reaches a configured durability threshold.", FeatureCategory.QUALITY_OF_LIFE);
+        add(registry, "item_swap", "Item Swap", "Configure explicit, user-triggered hotbar item swap shortcuts.", FeatureCategory.QUALITY_OF_LIFE);
+        add(registry, "item_scroller", "Item Scroller", "Configure inventory scrolling behavior.", FeatureCategory.QUALITY_OF_LIFE);
+        add(registry, "lock_slot", "Lock Slot", "Prevent accidental local hotbar slot changes.", FeatureCategory.QUALITY_OF_LIFE);
+        add(registry, "fast_swap", "Fast Swap", "Provide configurable manual item-swap shortcuts.", FeatureCategory.QUALITY_OF_LIFE);
+        add(registry, "auto_reconnect", "Auto Reconnect", "Offer a user-configured reconnect prompt after an unexpected disconnect.", FeatureCategory.QUALITY_OF_LIFE);
+        add(registry, "auto_respawn", "Auto Respawn", "Offer a configurable respawn confirmation shortcut.", FeatureCategory.QUALITY_OF_LIFE);
+        add(registry, "shulker_preview", "Shulker Preview", "Preview container contents when supported by client data.", FeatureCategory.QUALITY_OF_LIFE);
 
         // Performance and content
         add(registry, "performance_profile", "Performance Profile", "Apply a compatible client-side graphics profile.", FeatureCategory.PERFORMANCE);
