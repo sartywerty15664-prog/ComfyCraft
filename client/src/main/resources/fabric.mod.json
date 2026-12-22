@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "comfycraft",
+  "version": "${version}",
+  "name": "ComfyCraft Client",
+  "description": "A modular, Linux-first Minecraft client focused on configurable visuals and quality-of-life tools.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.comfycraft.client.ComfyCraftClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
